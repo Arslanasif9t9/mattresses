@@ -15,7 +15,7 @@ export default {
     extend: {
       fontFamily: {
         sans: ['Inter', 'sans-serif'],
-        serif: ['Playfair Display', 'serif'],
+        display: ['Rajdhani', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",
@@ -51,12 +51,12 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
-        cream: "hsl(var(--cream))",
-        midnight: "hsl(var(--midnight))",
-        gold: "hsl(var(--gold))",
-        lavender: "hsl(var(--lavender))",
-        cloud: "hsl(var(--cloud))",
-        sage: "hsl(var(--sage))",
+        steel: "hsl(var(--steel))",
+        dark: "hsl(var(--dark))",
+        flame: "hsl(var(--flame))",
+        electric: "hsl(var(--electric))",
+        chrome: "hsl(var(--chrome))",
+        asphalt: "hsl(var(--asphalt))",
         whatsapp: "hsl(var(--whatsapp))",
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
