@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Wrench, MapPin, Phone, Mail, Truck } from 'lucide-react';
+import { Moon, MapPin, Phone, Mail, Truck } from 'lucide-react';
 
 export const Footer = () => {
   return (
@@ -14,14 +14,14 @@ export const Footer = () => {
             viewport={{ once: true }}
           >
             <Link to="/" className="flex items-center gap-2 mb-4">
-              <Wrench className="w-8 h-8 text-flame" />
-              <span className="text-2xl font-display font-bold uppercase">
-                Auto<span className="text-flame">Zone</span>Pro
+              <Moon className="w-8 h-8 text-gold" />
+              <span className="text-2xl font-serif font-bold">
+                Dream<span className="text-gold">Rest</span>
               </span>
             </Link>
             <p className="text-primary-foreground/70 text-sm leading-relaxed">
-              Premium auto parts and accessories for every vehicle.
-              Fast delivery across Vancouver and the Greater Vancouver Area.
+              Premium mattresses and bedding solutions for the perfect night's sleep. 
+              Serving Vancouver and the Greater Vancouver Area.
             </p>
           </motion.div>
 
@@ -32,13 +32,13 @@ export const Footer = () => {
             viewport={{ once: true }}
             transition={{ delay: 0.1 }}
           >
-            <h4 className="font-display text-lg font-semibold mb-4 uppercase">Quick Links</h4>
+            <h4 className="font-serif text-lg font-semibold mb-4">Quick Links</h4>
             <ul className="space-y-3">
-              {['All Parts', 'Part Finder', 'About'].map((item) => (
+              {['Mattresses', 'Box Springs', 'Bed Frames', 'Sleep Quiz'].map((item) => (
                 <li key={item}>
-                  <Link
+                  <Link 
                     to={`/${item.toLowerCase().replace(' ', '-')}`}
-                    className="text-primary-foreground/70 hover:text-flame transition-colors text-sm"
+                    className="text-primary-foreground/70 hover:text-gold transition-colors text-sm"
                   >
                     {item}
                   </Link>
@@ -54,13 +54,13 @@ export const Footer = () => {
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
           >
-            <h4 className="font-display text-lg font-semibold mb-4 uppercase">Categories</h4>
+            <h4 className="font-serif text-lg font-semibold mb-4">Categories</h4>
             <ul className="space-y-3">
-              {['Engine Parts', 'Bumpers', 'Headlights', 'Steering Wheels', 'Brake Pads', 'Tyres'].map((item) => (
+              {['Medium Comfort', 'Soft & Plush', 'Extra Firm', 'Bio Foam', 'Bamboo Foam'].map((item) => (
                 <li key={item}>
-                  <Link
-                    to="/shop"
-                    className="text-primary-foreground/70 hover:text-flame transition-colors text-sm"
+                  <Link 
+                    to="/mattresses"
+                    className="text-primary-foreground/70 hover:text-gold transition-colors text-sm"
                   >
                     {item}
                   </Link>
@@ -76,31 +76,31 @@ export const Footer = () => {
             viewport={{ once: true }}
             transition={{ delay: 0.3 }}
           >
-            <h4 className="font-display text-lg font-semibold mb-4 uppercase">Contact Us</h4>
+            <h4 className="font-serif text-lg font-semibold mb-4">Contact Us</h4>
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
-                <MapPin className="w-5 h-5 text-flame flex-shrink-0 mt-0.5" />
+                <MapPin className="w-5 h-5 text-gold flex-shrink-0 mt-0.5" />
                 <span className="text-primary-foreground/70 text-sm">
                   Vancouver, BC, Canada<br />
                   Greater Vancouver Area
                 </span>
               </li>
               <li className="flex items-center gap-3">
-                <Truck className="w-5 h-5 text-flame flex-shrink-0" />
+                <Truck className="w-5 h-5 text-gold flex-shrink-0" />
                 <span className="text-primary-foreground/70 text-sm">
-                  Fast Delivery in Vancouver
+                  Free Delivery in Vancouver
                 </span>
               </li>
               <li className="flex items-center gap-3">
-                <Phone className="w-5 h-5 text-flame flex-shrink-0" />
-                <a href="tel:+16041234567" className="text-primary-foreground/70 hover:text-flame text-sm">
+                <Phone className="w-5 h-5 text-gold flex-shrink-0" />
+                <a href="tel:+16041234567" className="text-primary-foreground/70 hover:text-gold text-sm">
                   +1 (604) 123-4567
                 </a>
               </li>
               <li className="flex items-center gap-3">
-                <Mail className="w-5 h-5 text-flame flex-shrink-0" />
-                <a href="mailto:info@autozonepro.ca" className="text-primary-foreground/70 hover:text-flame text-sm">
-                  info@autozonepro.ca
+                <Mail className="w-5 h-5 text-gold flex-shrink-0" />
+                <a href="mailto:info@dreamrest.ca" className="text-primary-foreground/70 hover:text-gold text-sm">
+                  info@dreamrest.ca
                 </a>
               </li>
             </ul>
@@ -111,13 +111,13 @@ export const Footer = () => {
         <div className="border-t border-primary-foreground/10 pt-8">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-primary-foreground/50 text-sm">
-              © 2024 AutoZonePro. All rights reserved.
+              © 2024 DreamRest. All rights reserved.
             </p>
             <div className="flex items-center gap-6">
-              <Link to="/about" className="text-primary-foreground/50 hover:text-flame text-sm">
+              <Link to="/about" className="text-primary-foreground/50 hover:text-gold text-sm">
                 Privacy Policy
               </Link>
-              <Link to="/about" className="text-primary-foreground/50 hover:text-flame text-sm">
+              <Link to="/about" className="text-primary-foreground/50 hover:text-gold text-sm">
                 Terms of Service
               </Link>
             </div>

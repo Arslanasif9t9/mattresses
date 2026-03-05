@@ -1,13 +1,15 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, ShoppingBag, Wrench } from 'lucide-react';
+import { Menu, X, Moon, ShoppingBag } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
 const navLinks = [
   { href: '/', label: 'Home' },
-  { href: '/shop', label: 'All Parts' },
-  { href: '/part-finder', label: 'Part Finder' },
+  { href: '/mattresses', label: 'Mattresses' },
+  { href: '/box-springs', label: 'Box Springs' },
+  { href: '/bed-frames', label: 'Bed Frames' },
+  { href: '/sleep-quiz', label: 'Sleep Quiz' },
   { href: '/about', label: 'About' },
 ];
 
@@ -30,9 +32,9 @@ export const Header = () => {
               whileHover={{ scale: 1.05 }}
               className="flex items-center gap-2"
             >
-              <Wrench className="w-8 h-8 text-flame" />
-              <span className="text-2xl font-display font-bold text-foreground uppercase tracking-wider">
-                Auto<span className="text-flame">Zone</span>Pro
+              <Moon className="w-8 h-8 text-gold" />
+              <span className="text-2xl font-serif font-bold text-primary">
+                Dream<span className="text-gold">Rest</span>
               </span>
             </motion.div>
           </Link>
@@ -45,15 +47,15 @@ export const Header = () => {
                 to={link.href}
                 className="relative group"
               >
-                <span className={`text-sm font-medium uppercase tracking-wider transition-colors ${
+                <span className={`text-sm font-medium transition-colors ${
                   location.pathname === link.href 
-                    ? 'text-flame' 
+                    ? 'text-gold' 
                     : 'text-foreground/80 hover:text-foreground'
                 }`}>
                   {link.label}
                 </span>
                 <motion.span
-                  className="absolute -bottom-1 left-0 w-full h-0.5 bg-flame origin-left"
+                  className="absolute -bottom-1 left-0 w-full h-0.5 bg-gold origin-left"
                   initial={{ scaleX: 0 }}
                   animate={{ scaleX: location.pathname === link.href ? 1 : 0 }}
                   whileHover={{ scaleX: 1 }}
@@ -65,10 +67,10 @@ export const Header = () => {
 
           {/* CTA Button */}
           <div className="hidden lg:flex items-center gap-4">
-            <Link to="/shop">
-              <Button className="bg-flame text-accent-foreground hover:bg-flame/90 font-semibold uppercase tracking-wider">
+            <Link to="/mattresses">
+              <Button className="bg-gold text-midnight hover:bg-gold/90 font-semibold">
                 <ShoppingBag className="w-4 h-4 mr-2" />
-                Shop Parts
+                Shop Now
               </Button>
             </Link>
           </div>
@@ -98,19 +100,19 @@ export const Header = () => {
                   key={link.href}
                   to={link.href}
                   onClick={() => setIsOpen(false)}
-                  className={`text-lg font-medium uppercase py-2 ${
+                  className={`text-lg font-medium py-2 ${
                     location.pathname === link.href 
-                      ? 'text-flame' 
+                      ? 'text-gold' 
                       : 'text-foreground/80'
                   }`}
                 >
                   {link.label}
                 </Link>
               ))}
-              <Link to="/shop" onClick={() => setIsOpen(false)}>
-                <Button className="w-full bg-flame text-accent-foreground hover:bg-flame/90 mt-4 uppercase">
+              <Link to="/mattresses" onClick={() => setIsOpen(false)}>
+                <Button className="w-full bg-gold text-midnight hover:bg-gold/90 mt-4">
                   <ShoppingBag className="w-4 h-4 mr-2" />
-                  Shop Parts
+                  Shop Now
                 </Button>
               </Link>
             </nav>
