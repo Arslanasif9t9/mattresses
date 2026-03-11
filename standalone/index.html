@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoZonePro - Auto Parts Store</title>
+  <meta name="description" content="Premium OEM & aftermarket auto parts. Engines, bumpers, headlights, steering wheels, brake pads & tyres. Vancouver delivery." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Rajdhani', 'sans-serif'],
+          },
+          colors: {
+            flame: '#e8461e',
+            steel: '#ebedf1',
+            dark: '#161c26',
+            asphalt: '#353d4a',
+            chrome: '#c3c8d1',
+            whatsapp: '#25D366',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    h1,h2,h3,h4,h5,h6 { font-family: 'Rajdhani', sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; }
+    .glass-card { background: rgba(255,255,255,0.85); backdrop-filter: blur(12px); border: 1px solid rgba(0,0,0,0.08); box-shadow: 0 4px 20px -2px rgba(22,28,38,0.1); }
+    .hover-lift { transition: all 0.4s ease-out; }
+    .hover-lift:hover { transform: translateY(-8px); box-shadow: 0 20px 40px -10px rgba(22,28,38,0.2); }
+    .product-img { transition: transform 0.5s ease; }
+    .product-card:hover .product-img { transform: scale(1.08); }
+    .filter-check { accent-color: #e8461e; width: 16px; height: 16px; cursor: pointer; }
+    .badge { font-size: 0.65rem; padding: 2px 8px; border-radius: 9999px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
+    @keyframes fadeUp { from { opacity:0; transform:translateY(30px); } to { opacity:1; transform:translateY(0); } }
+    .animate-fade-up { animation: fadeUp 0.5s ease-out forwards; opacity: 0; }
+    .star { color: #f59e0b; }
+  </style>
+</head>
+<body class="bg-gray-50 text-dark min-h-screen">
+
+  <!-- Header -->
+  <header class="bg-dark text-white sticky top-0 z-50 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2">
+        <div class="w-9 h-9 bg-flame rounded-lg flex items-center justify-center font-display font-bold text-sm">AZ</div>
+        <span class="font-display text-xl font-bold tracking-wider">AUTO<span class="text-flame">ZONE</span>PRO</span>
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="#" class="text-flame">All Parts</a>
+        <a href="#" class="hover:text-flame transition-colors">About</a>
+        <a href="#" class="hover:text-flame transition-colors">Contact</a>
+      </div>
+      <a href="https://wa.me/16041234567" target="_blank" class="bg-whatsapp hover:bg-green-600 text-white text-sm font-semibold px-4 py-2 rounded-lg transition-colors flex items-center gap-2">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="py-16 bg-gradient-to-br from-dark via-asphalt to-dark text-white text-center">
+    <div class="max-w-3xl mx-auto px-4 animate-fade-up">
+      <h1 class="text-4xl md:text-5xl font-display font-bold mb-4">Auto Parts Store</h1>
+      <p class="text-lg text-gray-300">Browse our full catalog of premium OEM & aftermarket auto parts.</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <div class="max-w-7xl mx-auto px-4 py-12">
+    <div class="flex flex-col lg:flex-row gap-8">
+
+      <!-- Mobile Filter Toggle -->
+      <div class="lg:hidden flex justify-between items-center">
+        <p id="mobile-count" class="text-gray-500 text-sm"></p>
+        <button onclick="document.getElementById('sidebar').classList.toggle('hidden')" class="border border-gray-300 text-sm px-4 py-2 rounded-lg flex items-center gap-2 hover:border-flame transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 4h18M3 12h18M3 20h18"/></svg>
+          Filters
+        </button>
+      </div>
+
+      <!-- Sidebar Filters -->
+      <aside id="sidebar" class="hidden lg:block lg:w-72 flex-shrink-0">
+        <div class="glass-card p-6 rounded-2xl sticky top-24 space-y-7">
+          <div class="flex items-center justify-between">
+            <h3 class="font-display text-xl font-semibold flex items-center gap-2">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 3v18m-6-6l6 6 6-6"/></svg>
+              Filters
+            </h3>
+            <button onclick="clearAllFilters()" id="clear-btn" class="text-sm text-flame hover:underline hidden">Clear All</button>
+          </div>
+
+          <!-- Category -->
+          <div>
+            <h4 class="font-semibold mb-3 text-xs uppercase tracking-widest text-gray-400">Category</h4>
+            <div id="filter-category" class="space-y-2"></div>
+          </div>
+
+          <!-- Subcategory -->
+          <div id="subcategory-section" class="hidden">
+            <h4 class="font-semibold mb-3 text-xs uppercase tracking-widest text-gray-400">Subcategory</h4>
+            <div id="filter-subcategory" class="space-y-2"></div>
+          </div>
+
+          <!-- Vehicle Type -->
+          <div>
+            <h4 class="font-semibold mb-3 text-xs uppercase tracking-widest text-gray-400">Vehicle Type</h4>
+            <div id="filter-vehicle" class="space-y-2"></div>
+          </div>
+
+          <!-- Brand -->
+          <div>
+            <h4 class="font-semibold mb-3 text-xs uppercase tracking-widest text-gray-400">Brand</h4>
+            <div id="filter-brand" class="space-y-2"></div>
+          </div>
+
+          <!-- Price Range -->
+          <div>
+            <h4 class="font-semibold mb-3 text-xs uppercase tracking-widest text-gray-400">Price Range</h4>
+            <div id="filter-price" class="space-y-2"></div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Products -->
+      <div class="flex-1">
+        <div class="hidden lg:flex items-center justify-between mb-6">
+          <p id="product-count" class="text-gray-500 text-sm"></p>
+        </div>
+        <div id="product-grid" class="grid md:grid-cols-2 xl:grid-cols-3 gap-6"></div>
+        <div id="no-results" class="hidden text-center py-16">
+          <p class="text-5xl mb-4">🔍</p>
+          <h3 class="text-xl font-semibold mb-2">No parts found</h3>
+          <p class="text-gray-400 mb-4">Try adjusting your filters</p>
+          <button onclick="clearAllFilters()" class="bg-flame text-white px-6 py-2 rounded-lg hover:bg-orange-600 transition-colors">Clear Filters</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-gray-400 py-12 mt-16">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <div class="font-display text-white text-xl font-bold mb-2">AUTO<span class="text-flame">ZONE</span>PRO</div>
+      <p class="text-sm mb-4">Premium Auto Parts • Vancouver, BC, Canada</p>
+      <p class="text-xs">&copy; 2026 AutoZonePro. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Product Detail Modal -->
+  <div id="modal" class="fixed inset-0 z-50 hidden">
+    <div class="absolute inset-0 bg-black/60 backdrop-blur-sm" onclick="closeModal()"></div>
+    <div class="absolute inset-4 md:inset-12 lg:inset-24 bg-white rounded-2xl overflow-y-auto shadow-2xl">
+      <button onclick="closeModal()" class="absolute top-4 right-4 w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-gray-200 transition-colors text-xl z-10">&times;</button>
+      <div id="modal-content" class="p-6 md:p-10"></div>
+    </div>
+  </div>
+
+<script>
+// ===== DATA =====
+const categoryLabels = { engine:'Engine Parts', bumper:'Bumpers', headlight:'Headlights', 'steering-wheel':'Steering Wheels', 'brake-pad':'Brake Pads', tyre:'Tyres' };
+const vehicleTypeLabels = { sedan:'Sedan', suv:'SUV', truck:'Truck', sports:'Sports Car', universal:'Universal Fit' };
+const brandLabels = { toyota:'Toyota', honda:'Honda', ford:'Ford', bmw:'BMW', universal:'Universal' };
+const subCategories = {
+  engine: [{id:'turbo',name:'Turbochargers'},{id:'exhaust',name:'Exhaust Systems'},{id:'intake',name:'Air Intake'},{id:'gasket',name:'Gaskets & Seals'}],
+  bumper: [{id:'front-bumper',name:'Front Bumpers'},{id:'rear-bumper',name:'Rear Bumpers'},{id:'bumper-guard',name:'Bumper Guards'}],
+  headlight: [{id:'led',name:'LED Headlights'},{id:'hid',name:'HID/Xenon'},{id:'halogen',name:'Halogen'},{id:'fog-light',name:'Fog Lights'}],
+  'steering-wheel': [{id:'sport',name:'Sport Steering'},{id:'leather',name:'Leather Wrapped'},{id:'oem',name:'OEM Replacement'}],
+  'brake-pad': [{id:'ceramic',name:'Ceramic Pads'},{id:'semi-metallic',name:'Semi-Metallic'},{id:'organic',name:'Organic Pads'},{id:'rotor',name:'Rotors & Discs'}],
+  tyre: [{id:'all-season',name:'All-Season'},{id:'winter',name:'Winter Tyres'},{id:'performance',name:'Performance'},{id:'off-road',name:'Off-Road'}]
+};
+const priceRanges = [{id:'under-100',label:'Under $100',min:0,max:100},{id:'100-300',label:'$100 - $300',min:100,max:300},{id:'300-500',label:'$300 - $500',min:300,max:500},{id:'500-plus',label:'$500+',min:500,max:Infinity}];
+
+const products = [
+  {id:'turbo-kit-pro',name:'TurboMax Pro Kit',category:'engine',subCategory:'turbo',vehicleType:'sports',brand:'universal',price:1299,originalPrice:1599,image:'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600',description:'High-performance turbocharger kit with intercooler. Adds up to 150HP.',features:['Ball Bearing Turbo','Intercooler Included','BOV Included','Universal Fitment'],rating:4.9,reviews:234,badge:'Best Seller',inStock:true},
+  {id:'cold-air-intake',name:'StormFlow Cold Air Intake',category:'engine',subCategory:'intake',vehicleType:'universal',brand:'universal',price:189,image:'https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=600',description:'Increase horsepower and throttle response with high-flow cold air intake.',features:['Washable Filter','+15HP Gain','Easy Install','Lifetime Warranty'],rating:4.7,reviews:567,inStock:true},
+  {id:'exhaust-system-titanium',name:'Titan Exhaust System',category:'engine',subCategory:'exhaust',vehicleType:'sports',brand:'universal',price:899,originalPrice:1099,image:'https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=600',description:'Titanium cat-back exhaust system with aggressive sound.',features:['Titanium Construction','Weight Savings','Deep Tone','Bolt-On Install'],rating:4.8,reviews:189,badge:'Premium',inStock:true},
+  {id:'engine-gasket-kit',name:'Complete Gasket Set',category:'engine',subCategory:'gasket',vehicleType:'universal',brand:'toyota',price:79,image:'https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600',description:'Complete engine gasket kit for full rebuild. OEM quality.',features:['Full Engine Set','OEM Spec','Heat Resistant','Toyota Compatible'],rating:4.5,reviews:312,inStock:true},
+  {id:'front-bumper-sport',name:'AeroEdge Sport Bumper',category:'bumper',subCategory:'front-bumper',vehicleType:'sedan',brand:'universal',price:449,originalPrice:549,image:'https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600',description:'Aggressive sport-style front bumper with integrated lip.',features:['FRP Construction','Fog Light Ready','Splitter Included','Primer Finish'],rating:4.6,reviews:145,badge:'Hot Deal',inStock:true},
+  {id:'rear-bumper-diffuser',name:'RearGuard Diffuser Bumper',category:'bumper',subCategory:'rear-bumper',vehicleType:'sedan',brand:'universal',price:389,image:'https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=600',description:'Rear bumper with built-in diffuser for improved aerodynamics.',features:['Diffuser Design','ABS Plastic','Easy Install','Exhaust Cutouts'],rating:4.4,reviews:98,inStock:true},
+  {id:'bumper-guard-chrome',name:'ChromeShield Guard',category:'bumper',subCategory:'bumper-guard',vehicleType:'truck',brand:'ford',price:199,image:'https://images.unsplash.com/photo-1549317661-bd32c8ce0abb?w=600',description:'Heavy-duty chrome bumper guard for trucks.',features:['Stainless Steel','Chrome Finish','No-Drill Mount','Ford Compatible'],rating:4.7,reviews:234,inStock:true},
+  {id:'led-headlight-pro',name:'LumiPro LED Kit',category:'headlight',subCategory:'led',vehicleType:'universal',brand:'universal',price:149,originalPrice:199,image:'https://images.unsplash.com/photo-1489824904134-891ab64532f1?w=600',description:'20000 lumen LED headlight conversion kit.',features:['20000 Lumens','6000K White','Canbus Ready','Plug & Play'],rating:4.8,reviews:892,badge:'Top Rated',inStock:true},
+  {id:'hid-xenon-kit',name:'XenonBlast HID Kit',category:'headlight',subCategory:'hid',vehicleType:'universal',brand:'universal',price:119,image:'https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=600',description:'55W HID xenon conversion kit with slim ballasts.',features:['55W Power','Slim Ballast','Quick Start','UV Protection'],rating:4.5,reviews:456,inStock:true},
+  {id:'fog-light-yellow',name:'AmberStorm Fog Lights',category:'headlight',subCategory:'fog-light',vehicleType:'suv',brand:'universal',price:89,image:'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=600',description:'Amber LED fog lights for rain, fog, and snow.',features:['3000K Amber','IP68 Waterproof','SAE Approved','Wiring Included'],rating:4.6,reviews:324,inStock:true},
+  {id:'sport-steering-carbon',name:'CarbonGrip Racing Wheel',category:'steering-wheel',subCategory:'sport',vehicleType:'sports',brand:'universal',price:349,originalPrice:429,image:'https://images.unsplash.com/photo-1547744152-14d985cb937f?w=600',description:'Carbon fiber flat-bottom racing steering wheel.',features:['Carbon Fiber','Flat Bottom','Quick Release','Suede Grip'],rating:4.9,reviews:167,badge:'Premium',inStock:true},
+  {id:'leather-steering-luxury',name:'LuxeTouch Leather Wheel',category:'steering-wheel',subCategory:'leather',vehicleType:'sedan',brand:'bmw',price:279,image:'https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=600',description:'Premium hand-stitched Italian leather steering wheel.',features:['Italian Leather','Hand Stitched','Heated Option','BMW Compatible'],rating:4.7,reviews:203,inStock:true},
+  {id:'ceramic-brake-pro',name:'StopForce Ceramic Pads',category:'brake-pad',subCategory:'ceramic',vehicleType:'universal',brand:'universal',price:69,image:'https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600',description:'Low-dust ceramic brake pads for quiet stopping.',features:['Low Dust','Quiet Operation','Long Life','Anti-Squeal Shims'],rating:4.8,reviews:1023,badge:'Best Seller',inStock:true},
+  {id:'drilled-rotors-set',name:'DrillTech Rotor Set',category:'brake-pad',subCategory:'rotor',vehicleType:'universal',brand:'universal',price:189,originalPrice:239,image:'https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600',description:'Cross-drilled and slotted performance brake rotors.',features:['Drilled & Slotted','G3000 Cast Iron','Zinc Coated','Pair Included'],rating:4.7,reviews:678,inStock:true},
+  {id:'semi-metallic-heavy',name:'IronGrip Heavy-Duty Pads',category:'brake-pad',subCategory:'semi-metallic',vehicleType:'truck',brand:'ford',price:89,image:'https://images.unsplash.com/photo-1549317661-bd32c8ce0abb?w=600',description:'Heavy-duty semi-metallic brake pads for trucks.',features:['Heavy-Duty','Tow Rated','High Heat Tolerance','Ford F-150 Fit'],rating:4.6,reviews:445,inStock:true},
+  {id:'all-season-touring',name:'RoadMaster All-Season',category:'tyre',subCategory:'all-season',vehicleType:'sedan',brand:'universal',price:129,image:'https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=600',description:'Premium all-season touring tyre with 80,000km warranty.',features:['80,000km Warranty','Wet Grip A-Rated','Low Noise','Fuel Efficient'],rating:4.7,reviews:1245,badge:'Popular',inStock:true},
+  {id:'winter-tyre-studless',name:'ArcticGrip Winter Tyre',category:'tyre',subCategory:'winter',vehicleType:'suv',brand:'universal',price:169,image:'https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=600',description:'Studless winter tyre with ice-grip compound. BC approved.',features:['Mountain Snowflake','Ice Compound','Studdable','Vancouver Winters'],rating:4.9,reviews:567,badge:'Winter Ready',inStock:true},
+  {id:'performance-tyre-ultra',name:'SpeedHawk Ultra Performance',category:'tyre',subCategory:'performance',vehicleType:'sports',brand:'universal',price:249,originalPrice:299,image:'https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600',description:'Ultra-high performance summer tyre for spirited driving.',features:['AA Wet Grip','300 Treadwear','Reinforced Sidewall','Track Capable'],rating:4.8,reviews:334,inStock:true},
+  {id:'off-road-at',name:'TrailBlazer All-Terrain',category:'tyre',subCategory:'off-road',vehicleType:'truck',brand:'universal',price:199,image:'https://images.unsplash.com/photo-1549317661-bd32c8ce0abb?w=600',description:'Aggressive all-terrain tyre for on and off-road.',features:['All-Terrain','Mud & Snow Rated','Chip Resistant','LT Rated'],rating:4.6,reviews:456,inStock:true}
+];
+
+// ===== STATE =====
+let filters = { category:[], subCategory:[], vehicleType:[], brand:[], price:[] };
+
+// ===== INIT =====
+function init() {
+  renderFilterGroup('filter-category', Object.entries(categoryLabels), 'category');
+  renderFilterGroup('filter-vehicle', Object.entries(vehicleTypeLabels), 'vehicleType');
+  renderFilterGroup('filter-brand', Object.entries(brandLabels), 'brand');
+  renderFilterGroup('filter-price', priceRanges.map(r=>[r.id, r.label]), 'price');
+  applyFilters();
+}
+
+function renderFilterGroup(containerId, items, filterKey) {
+  const c = document.getElementById(containerId);
+  c.innerHTML = items.map(([val, label]) => `
+    <label class="flex items-center gap-3 cursor-pointer group">
+      <input type="checkbox" class="filter-check" data-key="${filterKey}" data-value="${val}" onchange="toggleFilter('${filterKey}','${val}')" />
+      <span class="text-sm group-hover:text-flame transition-colors">${label}</span>
+    </label>
+  `).join('');
+}
+
+function toggleFilter(key, value) {
+  const i = filters[key].indexOf(value);
+  if (i > -1) filters[key].splice(i, 1); else filters[key].push(value);
+  updateSubcategories();
+  applyFilters();
+  updateClearBtn();
+}
+
+function updateSubcategories() {
+  const sec = document.getElementById('subcategory-section');
+  const cont = document.getElementById('filter-subcategory');
+  if (filters.category.length === 0) { sec.classList.add('hidden'); filters.subCategory = []; return; }
+  sec.classList.remove('hidden');
+  const subs = filters.category.flatMap(cat => subCategories[cat] || []);
+  cont.innerHTML = subs.map(s => `
+    <label class="flex items-center gap-3 cursor-pointer group">
+      <input type="checkbox" class="filter-check" data-key="subCategory" data-value="${s.id}" ${filters.subCategory.includes(s.id)?'checked':''} onchange="toggleFilter('subCategory','${s.id}')" />
+      <span class="text-sm group-hover:text-flame transition-colors">${s.name}</span>
+    </label>
+  `).join('');
+}
+
+function applyFilters() {
+  const filtered = products.filter(p => {
+    if (filters.category.length && !filters.category.includes(p.category)) return false;
+    if (filters.subCategory.length && p.subCategory && !filters.subCategory.includes(p.subCategory)) return false;
+    if (filters.vehicleType.length && !filters.vehicleType.includes(p.vehicleType)) return false;
+    if (filters.brand.length && !filters.brand.includes(p.brand)) return false;
+    if (filters.price.length) {
+      const inRange = filters.price.some(id => { const r = priceRanges.find(x=>x.id===id); return r && p.price >= r.min && p.price < r.max; });
+      if (!inRange) return false;
+    }
+    return true;
+  });
+
+  const grid = document.getElementById('product-grid');
+  const noRes = document.getElementById('no-results');
+  document.getElementById('product-count').textContent = filtered.length + ' parts found';
+  document.getElementById('mobile-count').textContent = filtered.length + ' parts';
+
+  if (filtered.length === 0) { grid.innerHTML = ''; noRes.classList.remove('hidden'); return; }
+  noRes.classList.add('hidden');
+
+  grid.innerHTML = filtered.map((p, i) => `
+    <div class="product-card hover-lift bg-white rounded-2xl overflow-hidden border border-gray-100 cursor-pointer animate-fade-up" style="animation-delay:${i*0.05}s" onclick="openModal('${p.id}')">
+      <div class="relative overflow-hidden h-52">
+        <img src="${p.image}" alt="${p.name}" class="product-img w-full h-full object-cover" loading="lazy" />
+        ${p.badge ? `<span class="badge absolute top-3 left-3 bg-flame text-white">${p.badge}</span>` : ''}
+        ${p.originalPrice ? `<span class="badge absolute top-3 right-3 bg-green-500 text-white">-${Math.round((1-p.price/p.originalPrice)*100)}%</span>` : ''}
+      </div>
+      <div class="p-5">
+        <p class="text-xs text-gray-400 uppercase tracking-wider mb-1">${categoryLabels[p.category]}</p>
+        <h3 class="font-display text-lg font-bold mb-2 leading-tight">${p.name}</h3>
+        <div class="flex items-center gap-1 mb-3">
+          ${'★'.repeat(Math.round(p.rating)).split('').map(()=>'<span class="star text-sm">★</span>').join('')}
+          <span class="text-xs text-gray-400 ml-1">(${p.reviews})</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <div>
+            <span class="text-xl font-bold text-flame">$${p.price}</span>
+            ${p.originalPrice ? `<span class="text-sm text-gray-400 line-through ml-2">$${p.originalPrice}</span>` : ''}
+          </div>
+          <span class="text-xs px-3 py-1 rounded-full ${p.inStock ? 'bg-green-50 text-green-600' : 'bg-red-50 text-red-500'}">${p.inStock ? 'In Stock' : 'Out of Stock'}</span>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+function clearAllFilters() {
+  filters = { category:[], subCategory:[], vehicleType:[], brand:[], price:[] };
+  document.querySelectorAll('.filter-check').forEach(c => c.checked = false);
+  updateSubcategories();
+  applyFilters();
+  updateClearBtn();
+}
+
+function updateClearBtn() {
+  const has = Object.values(filters).some(a => a.length > 0);
+  document.getElementById('clear-btn').classList.toggle('hidden', !has);
+}
+
+// ===== MODAL =====
+function openModal(id) {
+  const p = products.find(x => x.id === id);
+  if (!p) return;
+  const phone = '16041234567';
+  const msg = encodeURIComponent(`Hi! I'm interested in:\n\n🔧 ${p.name}\n📦 Category: ${categoryLabels[p.category]}\n💰 Price: $${p.price}\n\nPlease share availability and delivery details for Vancouver.`);
+
+  document.getElementById('modal-content').innerHTML = `
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="rounded-xl overflow-hidden">
+        <img src="${p.image}" alt="${p.name}" class="w-full h-72 md:h-96 object-cover" />
+      </div>
+      <div>
+        <p class="text-xs uppercase tracking-widest text-gray-400 mb-1">${categoryLabels[p.category]}</p>
+        ${p.badge ? `<span class="badge bg-flame text-white mb-3 inline-block">${p.badge}</span>` : ''}
+        <h2 class="font-display text-3xl font-bold mb-3">${p.name}</h2>
+        <div class="flex items-center gap-2 mb-4">
+          <span class="star text-lg">${'★'.repeat(Math.round(p.rating))}</span>
+          <span class="text-sm text-gray-400">${p.rating} (${p.reviews} reviews)</span>
+        </div>
+        <div class="mb-6">
+          <span class="text-3xl font-bold text-flame">$${p.price}</span>
+          ${p.originalPrice ? `<span class="text-lg text-gray-400 line-through ml-3">$${p.originalPrice}</span><span class="ml-2 text-green-500 font-semibold text-sm">Save $${p.originalPrice - p.price}</span>` : ''}
+        </div>
+        <p class="text-gray-600 mb-6 leading-relaxed">${p.description}</p>
+        <div class="mb-6">
+          <h4 class="font-semibold text-sm uppercase tracking-wider text-gray-400 mb-3">Features</h4>
+          <div class="grid grid-cols-2 gap-2">
+            ${p.features.map(f => `<div class="flex items-center gap-2 text-sm"><span class="text-flame">✓</span>${f}</div>`).join('')}
+          </div>
+        </div>
+        <div class="flex items-center gap-2 text-sm text-gray-500 mb-6">
+          <span>🚗 ${vehicleTypeLabels[p.vehicleType]}</span>
+          <span>•</span>
+          <span>🏷️ ${brandLabels[p.brand]}</span>
+        </div>
+        <a href="https://wa.me/${phone}?text=${msg}" target="_blank" class="block w-full bg-whatsapp hover:bg-green-600 text-white text-center font-bold py-4 rounded-xl transition-colors text-lg">
+          Order via WhatsApp
+        </a>
+        <p class="text-center text-xs text-gray-400 mt-2">📍 Free delivery in Vancouver, BC</p>
+      </div>
+    </div>
+  `;
+  document.getElementById('modal').classList.remove('hidden');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal() {
+  document.getElementById('modal').classList.add('hidden');
+  document.body.style.overflow = '';
+}
+
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+init();
+</script>
+</body>
+</html>
