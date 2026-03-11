@@ -5,11 +5,9 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Layout } from "@/components/layout/Layout";
 import Home from "./pages/Home";
-import Mattresses from "./pages/Mattresses";
-import BoxSprings from "./pages/BoxSprings";
-import BedFrames from "./pages/BedFrames";
+import Shop from "./pages/Shop";
 import ProductDetail from "./pages/ProductDetail";
-import SleepQuiz from "./pages/SleepQuiz";
+import PartFinder from "./pages/PartFinder";
 import About from "./pages/About";
 import NotFound from "./pages/NotFound";
 
@@ -24,11 +22,9 @@ const App = () => (
         <Layout>
           <Routes>
             <Route path="/" element={<Home />} />
-            <Route path="/mattresses" element={<Mattresses />} />
-            <Route path="/box-springs" element={<BoxSprings />} />
-            <Route path="/bed-frames" element={<BedFrames />} />
+            <Route path="/shop" element={<Shop />} />
             <Route path="/product/:id" element={<ProductDetail />} />
-            <Route path="/sleep-quiz" element={<SleepQuiz />} />
+            <Route path="/part-finder" element={<PartFinder />} />
             <Route path="/about" element={<About />} />
             <Route path="*" element={<NotFound />} />
           </Routes>

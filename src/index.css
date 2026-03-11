@@ -2,58 +2,58 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
 
 @layer base {
   :root {
-    --background: 210 40% 98%;
-    --foreground: 222 47% 11%;
+    --background: 220 20% 97%;
+    --foreground: 220 30% 10%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222 47% 11%;
+    --card-foreground: 220 30% 10%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222 47% 11%;
+    --popover-foreground: 220 30% 10%;
 
-    --primary: 222 47% 20%;
-    --primary-foreground: 210 40% 98%;
+    --primary: 220 30% 12%;
+    --primary-foreground: 220 20% 97%;
 
-    --secondary: 45 100% 96%;
-    --secondary-foreground: 222 47% 11%;
+    --secondary: 220 15% 93%;
+    --secondary-foreground: 220 30% 10%;
 
-    --muted: 210 40% 96%;
-    --muted-foreground: 215 16% 47%;
+    --muted: 220 15% 93%;
+    --muted-foreground: 220 10% 45%;
 
-    --accent: 45 93% 58%;
-    --accent-foreground: 222 47% 11%;
+    --accent: 12 90% 55%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 214 32% 91%;
-    --input: 214 32% 91%;
-    --ring: 222 47% 20%;
+    --border: 220 15% 88%;
+    --input: 220 15% 88%;
+    --ring: 12 90% 55%;
 
     --radius: 0.75rem;
 
-    /* Custom colors for mattress theme */
-    --cream: 45 100% 96%;
-    --midnight: 222 47% 11%;
-    --gold: 45 93% 58%;
-    --lavender: 260 60% 65%;
-    --cloud: 210 40% 98%;
-    --sage: 150 20% 60%;
+    /* Custom auto parts theme */
+    --steel: 220 15% 93%;
+    --dark: 220 30% 10%;
+    --flame: 12 90% 55%;
+    --electric: 210 100% 55%;
+    --chrome: 220 20% 80%;
+    --asphalt: 220 15% 25%;
     --whatsapp: 142 70% 45%;
 
     /* Gradients */
-    --gradient-hero: linear-gradient(135deg, hsl(222 47% 11%) 0%, hsl(222 47% 20%) 50%, hsl(260 60% 25%) 100%);
-    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(210 40% 98%) 100%);
-    --gradient-gold: linear-gradient(135deg, hsl(45 93% 58%) 0%, hsl(35 93% 50%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(220 30% 8%) 0%, hsl(220 30% 15%) 50%, hsl(12 50% 15%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(220 20% 97%) 100%);
+    --gradient-flame: linear-gradient(135deg, hsl(12 90% 55%) 0%, hsl(30 95% 50%) 100%);
 
     /* Shadows */
-    --shadow-soft: 0 4px 20px -2px hsl(222 47% 11% / 0.1);
-    --shadow-hover: 0 20px 40px -10px hsl(222 47% 11% / 0.2);
-    --shadow-glow: 0 0 40px hsl(45 93% 58% / 0.3);
+    --shadow-soft: 0 4px 20px -2px hsl(220 30% 10% / 0.1);
+    --shadow-hover: 0 20px 40px -10px hsl(220 30% 10% / 0.2);
+    --shadow-glow: 0 0 40px hsl(12 90% 55% / 0.3);
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
@@ -66,25 +66,25 @@
   }
 
   .dark {
-    --background: 222 47% 11%;
-    --foreground: 210 40% 98%;
-    --card: 222 47% 15%;
-    --card-foreground: 210 40% 98%;
-    --popover: 222 47% 15%;
-    --popover-foreground: 210 40% 98%;
-    --primary: 45 93% 58%;
-    --primary-foreground: 222 47% 11%;
-    --secondary: 222 47% 20%;
-    --secondary-foreground: 210 40% 98%;
-    --muted: 222 47% 20%;
-    --muted-foreground: 215 20% 65%;
-    --accent: 45 93% 58%;
-    --accent-foreground: 222 47% 11%;
+    --background: 220 30% 8%;
+    --foreground: 220 20% 97%;
+    --card: 220 30% 12%;
+    --card-foreground: 220 20% 97%;
+    --popover: 220 30% 12%;
+    --popover-foreground: 220 20% 97%;
+    --primary: 12 90% 55%;
+    --primary-foreground: 220 30% 8%;
+    --secondary: 220 30% 15%;
+    --secondary-foreground: 220 20% 97%;
+    --muted: 220 30% 15%;
+    --muted-foreground: 220 10% 60%;
+    --accent: 12 90% 55%;
+    --accent-foreground: 0 0% 100%;
     --destructive: 0 63% 31%;
     --destructive-foreground: 210 40% 98%;
-    --border: 222 47% 20%;
-    --input: 222 47% 20%;
-    --ring: 45 93% 58%;
+    --border: 220 30% 18%;
+    --input: 220 30% 18%;
+    --ring: 12 90% 55%;
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
     --sidebar-primary: 224.3 76.3% 48%;
@@ -107,7 +107,10 @@
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: 'Playfair Display', serif;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
   }
 }
 
@@ -128,7 +131,7 @@
 
   .gradient-text {
     @apply bg-clip-text text-transparent;
-    background-image: var(--gradient-gold);
+    background-image: var(--gradient-flame);
   }
 
   .floating {
@@ -153,10 +156,10 @@
 
   @keyframes pulse-glow {
     0%, 100% {
-      box-shadow: 0 0 20px hsl(45 93% 58% / 0.3);
+      box-shadow: 0 0 20px hsl(12 90% 55% / 0.3);
     }
     50% {
-      box-shadow: 0 0 40px hsl(45 93% 58% / 0.6);
+      box-shadow: 0 0 40px hsl(12 90% 55% / 0.6);
     }
   }
 
